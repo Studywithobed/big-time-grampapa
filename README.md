@@ -17,7 +17,6 @@ GitHub only stores these files. The project itself runs in Claude.
 - Files ending in captions.md: captions for each story
 - journal-bug-list.md: Process Journal tester bugs
 - article_cover.png: article cover image
-- Big_Time_Grampapa_Brand_Agency_V1.txt: older copy of the instructions
 
 ## To restore
 Create a new Claude project, paste INSTRUCTIONS.txt into its instructions, then add the other files as context.
