@@ -15,9 +15,8 @@ GitHub only stores these files. The project itself runs in Claude.
 - grampapa-character-sheet.md: the Grampapa character
 
 ## Other files
-- Files ending in captions.md: captions for each story
+- Dec23_captions.md: latest captions, as posted. Older ones are archived in my private Studywithobed repo
 - journal-bug-list.md: Process Journal tester bugs
-- article_cover.png: article cover image
 
 ## To restore
 Create a new Claude project, paste INSTRUCTIONS.txt into its instructions, then add the other files as context.
